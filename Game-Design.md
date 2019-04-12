@@ -3,10 +3,18 @@
 ## Elevator Pitch
 *Verbose* (Name TBD) is a 2-D side-scrolling rogue-like action adventure game where you will play as a greedy adventurer in quest for power and loot !
 
-You will explore the insides of the great monsters and the insides of the monsters within. Keep going deeper down the monsters hole and find a way to [REDACTED]
+You will explore the insides of the great monsters and the insides of the monsters within. Keep going deeper down the monsters hole and find a way to [TBD]
+
+# Input Layout
+[KEYBOARD AND CONTROLLER LAYOUT]
 
 # 3C
 [IMAGE]
+## Movement
+
+## Dash
+
+## Jump
 
 
 # Combat
