@@ -55,7 +55,7 @@ You fight using a melee weapon throughout the whole experience. But don't get to
 Attacking with the sword is done with the press of a button. Depending on the weapon, the attack will change according to three variables
 
 ## Attack Sequence
-![Combat](images/combat.gif)
+![Combat](images/Combat.gif)
 
 ### Anticipation
 
