@@ -52,6 +52,26 @@ You fight using a melee weapon throughout the whole experience. But don't get to
 
 [HITBOX SCHEMATIC]
 
+Attacking with the sword is done with the press of a button. Depending on the weapon, the attack will change according to three variables
+
+- Attack
+
+[IMAGE]
+
+This correspond to the time and force the blade take to hit the target. During this time, the weapon does not inflict damage. This section is made to be quick or, if needed, add anticipation to movement before strike
+
+- Strike
+
+[IMAGE]
+
+This is the time where the weapon inflict damage. As long as the weapon is at this state, it will deal damage.
+
+- Recovery
+
+[IMAGE]
+
+This is the time the weapon make to return to original position before being able to strike again.
+
 # Weapons
 In Verbose, weapons are randomized and stats are defined by weapon parts and statistics scaling by level.
 
