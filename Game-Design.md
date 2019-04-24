@@ -54,21 +54,23 @@ You fight using a melee weapon throughout the whole experience. But don't get to
 
 Attacking with the sword is done with the press of a button. Depending on the weapon, the attack will change according to three variables
 
-- Attack
+## Attack Sequence
+![Combat](images/combat.gif)
 
-[IMAGE]
+### Anticipation
+
+
+### Attack
 
 This correspond to the time and force the blade take to hit the target. During this time, the weapon does not inflict damage. This section is made to be quick or, if needed, add anticipation to movement before strike
 
-- Strike
+### Strike
 
-[IMAGE]
+### Follow Through
 
 This is the time where the weapon inflict damage. As long as the weapon is at this state, it will deal damage.
 
-- Recovery
-
-[IMAGE]
+### Recovery
 
 This is the time the weapon make to return to original position before being able to strike again.
 
@@ -80,10 +82,15 @@ In Verbose, weapons are randomized and stats are defined by weapon parts and sta
 All *"swords"* are composed of 3 parts **Handle**, **Guard** and **Blade**
 
 ## The Handle
+A light handle allows quick handling
+(Strike  -- / Anticipation --)
 
 ## The Guard
+Give ... but may also give special effects
 
 ## The Blade
+Defines Strengh and weight of the weapon
+(Attack ++ / Anticipation ++ / Recovery +)
 
 
 # Level Design
