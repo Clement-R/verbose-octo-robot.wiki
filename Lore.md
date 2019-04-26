@@ -34,3 +34,29 @@ Big Bug a huge bosses caused by a new feature or a "developement surprise". Thei
 
 Defeating it just opend the pandora's box a little more, and allows you to go even deeper in the code to handle new bugs and defeate new sudden features...
 
+# Examples
+## Worlds / Boss types
+- Wwise/FMod integration
+- E3 Demo
+- TRC Requirements
+- New Feature
+- Deleting this new feature after 3 months
+- Engine Update
+- New Team / Company Merge
+
+## Bug / Mob Types 
+> Antoine : I am not a developper, so these might be dumb
+
+- Infinite Loops
+- Memory Overflow
+- Placeholder assets
+- Ensures
+
+## Weapon Special Effects 
+- Glitch
+- Debugging..?
+
+## Other
+Game Over Screen = Crash of the game
+
+Each of the Boss fight / New world can be introduced by a small 2D Cinematic of how quick those horrible decisions happened
