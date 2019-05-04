@@ -57,22 +57,31 @@ Attacking with the sword is done with the press of a button. Depending on the we
 ## Attack Sequence
 ![Combat](images/Combat.gif)
 
+Attacking in Verbose can be separated in 5 different phases : **Anticipation, Strike, Follow Through, Recovery**
+
 ### Anticipation
 
 
-### Attack
+### Strike
 
 This correspond to the time and force the blade take to hit the target. During this time, the weapon does not inflict damage. This section is made to be quick or, if needed, add anticipation to movement before strike
-
-### Strike
 
 ### Follow Through
 
 This is the time where the weapon inflict damage. As long as the weapon is at this state, it will deal damage.
 
+But during this tim
+
 ### Recovery
 
 This is the time the weapon make to return to original position before being able to strike again.
+
+## Attack behavior depending on movement
+
+| (A) | -> + (A) |
+| :---: | :--------: |
+| ![](images/Static.gif) | ![](images/Movement.gif)|
+| | During the Strike phase, the character will dash in the movement direction |
 
 # Weapons
 In Verbose, weapons are randomized and stats are defined by weapon parts and statistics scaling by level.
