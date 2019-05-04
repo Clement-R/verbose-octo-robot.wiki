@@ -78,10 +78,10 @@ This is the time the weapon make to return to original position before being abl
 
 ## Attack behavior depending on movement
 
-| (A) | -> + (A) |
-| :---: | :--------: |
-| ![](images/Static.gif) | ![](images/Movement.gif)|
-| | During the Strike phase, the character will dash in the movement direction |
+| (Atk) | -> + (Atk) | (Jump) ... (Atk) |
+| :---: | :--------: | :---: |
+| ![](images/Static.gif) | ![](images/Movement.gif) | ![](images/JumpAtk.gif) |
+| | During the Strike phase, the character will dash in the movement direction | During the Strike phase while in the air, the player floats in place before falling down again|
 
 # Weapons
 In Verbose, weapons are randomized and stats are defined by weapon parts and statistics scaling by level.
